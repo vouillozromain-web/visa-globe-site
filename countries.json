@@ -1,0 +1,28 @@
+{
+  "France": {
+    "Japan": {
+      "visa_required": false,
+      "price_usd": 0,
+      "stay_duration": "90 days"
+    },
+    "USA": {
+      "visa_required": true,
+      "price_usd": 160,
+      "stay_duration": "90 days"
+    }
+  },
+  "USA": {
+    "India": {
+      "visa_required": true,
+      "price_usd": 100,
+      "stay_duration": "30 days"
+    }
+  },
+  "India": {
+    "Germany": {
+      "visa_required": true,
+      "price_usd": 80,
+      "stay_duration": "90 days"
+    }
+  }
+}
